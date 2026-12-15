@@ -171,3 +171,10 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 17. B-Trees | `cap17/insertar.c` | inserte: inserción en el B-Tree |
 | 17. B-Trees | `cap17/descartar.c` | descartar (ver nota del editor) |
 | 17. B-Trees | `cap17/test.c` | Test de las funciones |
+| 18. Pagodas | `cap18/crea_nodo.c` | getnodo: pagoda de un elemento |
+| 18. Pagodas | `cap18/mezclar.c` | merge: mezcla de dos pagodas |
+| 18. Pagodas | `cap18/descartar.c` | descartar: saca la raíz (mínimo) y mezcla las subpagodas |
+| 18. Pagodas | `cap18/mostrar.c` | prtpagoda: listas circulares de la raíz |
+| 18. Pagodas | `cap18/e1_enqueue.c` | Ejercicio E18.1: enqueue |
+| 18. Pagodas | `cap18/e2_dequeue.c` | Ejercicio E18.2: dequeue |
+| 18. Pagodas | `cap18/e3_cola_lista.c` | Ejercicio E18.3: cola de prioridad en lista ordenada |
