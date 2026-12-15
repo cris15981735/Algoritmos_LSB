@@ -225,3 +225,29 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 25. Listas aleatorizadas. Skip lists. | `cap25/insertar_descartar.c` | Inserción y descarte en la lista de saltos |
 | 25. Listas aleatorizadas. Skip lists. | `cap25/buscar.c` | Búsqueda en la lista de saltos |
 | 25. Listas aleatorizadas. Skip lists. | `cap25/test_skiplist.c` | Prueba de las funciones de la lista de saltos |
+| A2. Introducción al lenguaje C | `apendice2/memmove.c` | memmove: copia entre zonas que pueden traslaparse |
+| A2. Introducción al lenguaje C | `apendice2/memmove_bloques.c` | Copia por bloques (rettype) de la biblioteca |
+| A2. Introducción al lenguaje C | `apendice2/strtok.c` | strtok: separa un string en tokens |
+| A2. Introducción al lenguaje C | `apendice2/ltoa.c` | ltoa: entero largo a string en cualquier base |
+| A2. Introducción al lenguaje C | `apendice2/strtol.c` | strtol: string a entero largo |
+| A2. Introducción al lenguaje C | `apendice2/ctype_tabla.c` | Tabla _ctype_ de clasificación de caracteres |
+| A2. Introducción al lenguaje C | `apendice2/sum.c` | Función con número variable de argumentos (stdarg) |
+| A2. Introducción al lenguaje C | `apendice2/ten.c` | Potencia de diez (pow(10, e)) con un switch por bit del exponente |
+| A2. Introducción al lenguaje C | `apendice2/ten2.c` | Potencias de diez con arreglo estático |
+| A2. Introducción al lenguaje C | `apendice2/round.c` | Redondeo de la mantisa a i cifras |
+| A2. Introducción al lenguaje C | `apendice2/convierta.c` | Cambio de base de un número real (algoritmo uno) |
+| A2. Introducción al lenguaje C | `apendice2/convierta2.c` | Cambio de base de un número real (algoritmo dos) |
+| A2. Introducción al lenguaje C | `apendice2/prtmantisa.c` | Imprime la mantisa (algoritmo uno) |
+| A2. Introducción al lenguaje C | `apendice2/prtmantisa_2.c` | Imprime la mantisa con redondeo (algoritmo dos) |
+| A2. Introducción al lenguaje C | `apendice2/prtexp.c` | Imprime el exponente |
+| A2. Introducción al lenguaje C | `apendice2/printf_esquema.c` | Esquema de printf |
+| A2. Introducción al lenguaje C | `apendice2/scanf_esquema.c` | Esquema de scanf |
+| A2. Introducción al lenguaje C | `apendice2/printf_spim.c` | printf para SPIM |
+| A2. Introducción al lenguaje C | `apendice2/scanf_spim.c` | scanf para SPIM |
+| A2. Introducción al lenguaje C | `apendice2/doprnt.c` | _doprnt: listado completo de printf |
+| A2. Introducción al lenguaje C | `apendice2/seno_reduccion.c` | Reducción del argumento del seno al primer cuadrante |
+| A2. Introducción al lenguaje C | `apendice2/eval_poly.c` | Evaluación de un polinomio (algoritmo completo del seno) |
+| A2. Introducción al lenguaje C | `apendice2/frexp_3.c` | frexp con punteros, incluye cero, subnormales e infinito |
+| A2. Introducción al lenguaje C | `apendice2/frexp_5.c` | frexp con unión de bytes |
+| A2. Introducción al lenguaje C | `apendice2/union_campos_bits.c` | Unión con estructuras de campos de bits para el exponente |
+| A2. Introducción al lenguaje C | `apendice2/pfrexp.c` | frexp con campos de bits |
