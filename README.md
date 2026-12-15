@@ -120,3 +120,8 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 10. Grafos | `cap10/grafo_orientado.c` | Funciones del grafo orientado con pesos |
 | 10. Grafos | `cap10/dfs_trayectorias.c` | Árbol de trayectorias con búsqueda en profundidad |
 | 10. Grafos | `cap10/dijkstra.c` | sptDijkstra: algoritmo de Dijkstra |
+| 11. Árboles AVL | `cap11/insertar_avl.c` | InsertarAVL e insertR (ver nota del editor) |
+| 11. Árboles AVL | `cap11/descartar_avl.c` | DescartarAVL y deleteR |
+| 11. Árboles AVL | `cap11/rotacion_izquierda.c` | lrot: rotación simple a la izquierda |
+| 11. Árboles AVL | `cap11/rotacion_derecha.c` | rrot: rotación simple a la derecha (ver nota del editor) |
+| 11. Árboles AVL | `cap11/otras_funciones.c` | Error, Altura, deltree, inorder |
