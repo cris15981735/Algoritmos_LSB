@@ -214,3 +214,7 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 23. Algoritmos numéricos | `cap23/newton_raphson.c` | Raíz por Newton-Raphson en un intervalo |
 | 23. Algoritmos numéricos | `cap23/rk4_phi.mpl` | Maple: genera la función Φ de Runge-Kutta de cuarto orden |
 | 23. Algoritmos numéricos | `cap23/rk4_taylor.mpl` | Maple: primer término del error (serie de Taylor) |
+| 24. Transformada rápida de Fourier | `cap24/bitreverse.c` | Reordenamiento con contador binario inverso |
+| 24. Transformada rápida de Fourier | `cap24/contadorinverso.c` | Reordenamiento generando la imagen especular del índice |
+| 24. Transformada rápida de Fourier | `cap24/mariposa_pares.c` | Genera los pares de la operación mariposa por nivel |
+| 24. Transformada rápida de Fourier | `cap24/fft.c` | FFT directa e inversa con partes real e imaginaria |
