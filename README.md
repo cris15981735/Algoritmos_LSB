@@ -163,3 +163,11 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 16. Treaps | `cap16/espinas.c` | espinas: largo de las espinas de un nodo |
 | 16. Treaps | `cap16/check.c` | check y prtprioridades (ver nota del editor) |
 | 16. Treaps | `cap16/test.c` | Test de las funciones (ver nota del editor) |
+| 17. B-Trees | `cap17/crea_nodo.c` | CreaNodo: nodo vacío del B-Tree |
+| 17. B-Trees | `cap17/mostrar.c` | PrtNodo y PrtBtree: mostrar el B-Tree por niveles |
+| 17. B-Trees | `cap17/buscar.c` | search: búsqueda binaria en cada nodo |
+| 17. B-Trees | `cap17/partir.c` | split: partir un nodo lleno |
+| 17. B-Trees | `cap17/insertar_no_lleno.c` | insertenolleno: inserción en nodo que no está lleno |
+| 17. B-Trees | `cap17/insertar.c` | inserte: inserción en el B-Tree |
+| 17. B-Trees | `cap17/descartar.c` | descartar (ver nota del editor) |
+| 17. B-Trees | `cap17/test.c` | Test de las funciones |
