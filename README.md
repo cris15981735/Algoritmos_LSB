@@ -251,3 +251,13 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | A2. Introducción al lenguaje C | `apendice2/frexp_5.c` | frexp con unión de bytes |
 | A2. Introducción al lenguaje C | `apendice2/union_campos_bits.c` | Unión con estructuras de campos de bits para el exponente |
 | A2. Introducción al lenguaje C | `apendice2/pfrexp.c` | frexp con campos de bits |
+| A3. Introducción a analizadores léxicos | `apendice3/reconocedor_simple.c` | Ejemplo A3.1: reconocedor simple con archivo de entrada |
+| A3. Introducción a analizadores léxicos | `apendice3/parser_bnf_1.c` | Ejemplo A3.2: parser BNF, declaraciones, error, getch, getsimbolo y factor |
+| A3. Introducción a analizadores léxicos | `apendice3/parser_bnf_2.c` | Ejemplo A3.2: parser BNF, expresion, produccion, bnfparser y main |
+| A3. Introducción a analizadores léxicos | `apendice3/getword.c` | Ejemplo A3.3: reconocedor de identificador (diagrama de estados) |
+| A3. Introducción a analizadores léxicos | `apendice3/parser_define.c` | Ejemplo A3.4: reconocedor de #define (diagrama de estados) |
+| A3. Introducción a analizadores léxicos | `apendice3/procesa_archivos.c` | Ejemplo A3.4: abre los archivos de entrada y salida |
+| A3. Introducción a analizadores léxicos | `apendice3/lectura_texto.c` | Lectura de un archivo de texto con estructura de líneas |
+| A3. Introducción a analizadores léxicos | `apendice3/arreglo_estructuras.c` | Llena un arreglo de estructuras desde un archivo |
+| A3. Introducción a analizadores léxicos | `apendice3/archivo_binario.c` | Escritura y lectura de un archivo binario (fwrite, fseek, fread) |
+| A3. Introducción a analizadores léxicos | `apendice3/lee_archivo.c` | Lectura y escritura de archivos por líneas |
