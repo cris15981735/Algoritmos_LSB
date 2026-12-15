@@ -7,3 +7,4 @@ AllowShortIfStatementsOnASingleLine: Never
 AllowShortFunctionsOnASingleLine: None
 SpacesBeforeTrailingComments: 2
 AlignTrailingComments: true
+SortIncludes: Never
