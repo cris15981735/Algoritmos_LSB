@@ -156,3 +156,10 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 15. Árboles AA | `cap15/descartar.c` | descartar en árbol AA (ver nota del editor) |
 | 15. Árboles AA | `cap15/check.c` | check: verificación de las propiedades |
 | 15. Árboles AA | `cap15/test.c` | Test de las funciones |
+| 16. Treaps | `cap16/crea_nodo.c` | getnodo: nodo con prioridad |
+| 16. Treaps | `cap16/rotaciones.c` | Macros rrotm y lrotm con contadores |
+| 16. Treaps | `cap16/insertar.c` | insertar en treap (recursivo) |
+| 16. Treaps | `cap16/descartar.c` | descartar en treap (iterativo, AjustaPadre) |
+| 16. Treaps | `cap16/espinas.c` | espinas: largo de las espinas de un nodo |
+| 16. Treaps | `cap16/check.c` | check y prtprioridades (ver nota del editor) |
+| 16. Treaps | `cap16/test.c` | Test de las funciones (ver nota del editor) |
