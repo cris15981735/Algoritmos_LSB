@@ -189,3 +189,14 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 20. Skew heaps | `cap20/bu_insertar.c` | Bottom-up: insert |
 | 20. Skew heaps | `cap20/bu_descartar.c` | Bottom-up: dequeue (ver nota del editor) |
 | 20. Skew heaps | `cap20/bu_test.c` | Bottom-up: test (ver nota del editor) |
+| 21. Heaps binomiales | `cap21/crea_nodo.c` | getnodo |
+| 21. Heaps binomiales | `cap21/mezclar_listas.c` | BinomialHeapMerge: mezcla de listas por grado |
+| 21. Heaps binomiales | `cap21/mezclar_listas_encabezado.c` | BinomialHeapMerge con nodo de encabezado |
+| 21. Heaps binomiales | `cap21/union.c` | BinomialHeapUnion: mezcla de dos colas binomiales |
+| 21. Heaps binomiales | `cap21/descartar.c` | dequeue |
+| 21. Heaps binomiales | `cap21/extrae_minimo.c` | ExtraeMinimo |
+| 21. Heaps binomiales | `cap21/extrae_minimo_encabezado.c` | ExtraeMinimo con centinela |
+| 21. Heaps binomiales | `cap21/reversar_lista.c` | ReversarLista |
+| 21. Heaps binomiales | `cap21/busca_minimo.c` | BinomialHeapMinumun |
+| 21. Heaps binomiales | `cap21/listar.c` | prtbinomial |
+| 21. Heaps binomiales | `cap21/test.c` | Test de las funciones (ver nota del editor) |
