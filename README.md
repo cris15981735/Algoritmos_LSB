@@ -178,3 +178,6 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 18. Pagodas | `cap18/e1_enqueue.c` | Ejercicio E18.1: enqueue |
 | 18. Pagodas | `cap18/e2_dequeue.c` | Ejercicio E18.2: dequeue |
 | 18. Pagodas | `cap18/e3_cola_lista.c` | Ejercicio E18.3: cola de prioridad en lista ordenada |
+| 19. Árboles izquierdistas | `cap19/balance.c` | Segmento de 19.3: balance del trayecto derecho (fragmento) |
+| 19. Árboles izquierdistas | `cap19/crea_nodo.c` | getnodo e initqueue |
+| 19. Árboles izquierdistas | `cap19/mezclar.c` | merge: mezcla de dos leftist (ver nota del editor) |
