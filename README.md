@@ -135,3 +135,7 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 12. Árboles coloreados | `cap12/insertar.c` | insertar en árbol coloreado |
 | 12. Árboles coloreados | `cap12/descartar.c` | descarta y delete_fix (ver nota del editor) |
 | 12. Árboles coloreados | `cap12/test.c` | Test de las operaciones (ver nota del editor) |
+| 13. Árboles desplegados | `cap13/splay.h` | Definiciones y prototipos de splay (ver nota del editor) |
+| 13. Árboles desplegados | `cap13/splay.c` | Splay bottom-up y top-down, insertar, buscar, borrar (ver nota del editor) |
+| 13. Árboles desplegados | `cap13/splay_utilitarias.c` | descartar y operaciones utilitarias |
+| 13. Árboles desplegados | `cap13/test.c` | Funciones para efectuar test de splay (ver nota del editor) |
