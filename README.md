@@ -37,5 +37,16 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 3. Administración de la memoria | `cap03/crea_nodo.c` | Ejemplo 3.14: CreaNodo y LiberaNodo (fragmento) |
 | 4. Complejidad temporal | `cap04/busqueda_binaria.c` | Búsqueda binaria (fragmento) |
 | 4. Complejidad temporal | `cap04/dividelog.c` | División en tiempo logarítmico (fragmento) |
+| 5. Conjuntos dinámicos | `cap05/largo_lista.c` | LargoLista con while |
+| 5. Conjuntos dinámicos | `cap05/seleccionar_minimo.c` | SeleccionarMinimo |
+| 5. Conjuntos dinámicos | `cap05/selmin.c` | SelMin con INT_MAX |
+| 5. Conjuntos dinámicos | `cap05/inserta_inicio_final.c` | insertainicio e insertafinal (fragmento) |
+| 5. Conjuntos dinámicos | `cap05/descartar.c` | Ejemplo 5.2: Descartar |
+| 5. Conjuntos dinámicos | `cap05/stack.h` | stack.h |
+| 5. Conjuntos dinámicos | `cap05/stack.c` | stack.c con arreglo dinámico (ver nota del editor sobre StackPop) |
+| 5. Conjuntos dinámicos | `cap05/buffer_uso.c` | Ejemplo 5.6: uso del buffer circular (fragmento) |
+| 5. Conjuntos dinámicos | `cap05/lista_circular.c` | P5.1 a): Insertar en lista circular |
+| 5. Conjuntos dinámicos | `cap05/inserte_en_orden.c` | E5.4: inserteenorden |
+| 5. Conjuntos dinámicos | `cap05/inserte_en_orden_header.c` | E5.4: inserteenordenHeader |
 | 8. Colas de prioridad | `cap08/heap.c` | Heap con `siftdown` basada en while |
 | 8. Colas de prioridad | `cap08/heap_for.c` | Heap con `siftdown` basada en for |
