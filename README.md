@@ -71,5 +71,17 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 6. Árboles binarios de búsqueda | `cap06/trayectoria2.c` | P6.3: trayectoria2 (ver nota del editor) |
 | 6. Árboles binarios de búsqueda | `cap06/imp_iterativo.c` | P6.3: ImpIterativo |
 | 6. Árboles binarios de búsqueda | `cap06/cola_macros.c` | P6.3: tipos y macros de la cola (ver nota del editor) |
+| 7. Tablas de hash | `cap07/acceso_directo.c` | Tabla de acceso directo: buscar, insertar y descartar (ver nota del editor) |
+| 7. Tablas de hash | `cap07/inthash.c` | Tipos u32/u16 e inthash (mezcla de bits) |
+| 7. Tablas de hash | `cap07/abierto_insertar.c` | Hash abierto: strsave e insertar |
+| 7. Tablas de hash | `cap07/abierto_descartar.c` | Hash abierto: descartar |
+| 7. Tablas de hash | `cap07/cerrado_tipos.c` | Hash cerrado: tipos y tabla |
+| 7. Tablas de hash | `cap07/cerrado_imprimir.c` | Hash cerrado: PrtItem y PrtTabla |
+| 7. Tablas de hash | `cap07/cerrado_buscar.c` | Hash cerrado: buscar |
+| 7. Tablas de hash | `cap07/cerrado_insertar.c` | Hash cerrado: insertar |
+| 7. Tablas de hash | `cap07/cerrado_descartar.c` | Hash cerrado: descartar |
+| 7. Tablas de hash | `cap07/p7_1_imprime.c` | P7.1: imprime y hash |
+| 7. Tablas de hash | `cap07/p7_1_secuencia.c` | P7.1: secuencia de operaciones |
+| 7. Tablas de hash | `cap07/e7_3_test.c` | E7.3: test de las funciones de 7.6.2.5 |
 | 8. Colas de prioridad | `cap08/heap.c` | Heap con `siftdown` basada en while |
 | 8. Colas de prioridad | `cap08/heap_for.c` | Heap con `siftdown` basada en for |
