@@ -139,3 +139,9 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 13. Árboles desplegados | `cap13/splay.c` | Splay bottom-up y top-down, insertar, buscar, borrar (ver nota del editor) |
 | 13. Árboles desplegados | `cap13/splay_utilitarias.c` | descartar y operaciones utilitarias |
 | 13. Árboles desplegados | `cap13/test.c` | Funciones para efectuar test de splay (ver nota del editor) |
+| 14. Árboles enhebrados | `cap14/mostrar.c` | printNodo y Mostrar: árbol enhebrado en niveles |
+| 14. Árboles enhebrados | `cap14/en_orden.c` | MasIzquierdista e InOrden: recorrido en orden con hebras |
+| 14. Árboles enhebrados | `cap14/buscar.c` | buscar en árbol enhebrado por la derecha |
+| 14. Árboles enhebrados | `cap14/insertar.c` | Insertar en árbol enhebrado por la derecha |
+| 14. Árboles enhebrados | `cap14/descartar.c` | Descartar con nodo centinela |
+| 14. Árboles enhebrados | `cap14/test.c` | testrtbst: verifica las propiedades del árbol enhebrado |
