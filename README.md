@@ -200,3 +200,7 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 21. Heaps binomiales | `cap21/busca_minimo.c` | BinomialHeapMinumun |
 | 21. Heaps binomiales | `cap21/listar.c` | prtbinomial |
 | 21. Heaps binomiales | `cap21/test.c` | Test de las funciones (ver nota del editor) |
+| 22. Pairing heaps | `cap22/crea_nodo.c` | getnodo |
+| 22. Pairing heaps | `cap22/insertar.c` | enqueue |
+| 22. Pairing heaps | `cap22/descartar.c` | dequeue: pares y selección de la nueva raíz (ver nota del editor) |
+| 22. Pairing heaps | `cap22/test.c` | Test de las funciones |
