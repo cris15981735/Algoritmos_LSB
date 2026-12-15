@@ -48,5 +48,28 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 5. Conjuntos dinámicos | `cap05/lista_circular.c` | P5.1 a): Insertar en lista circular |
 | 5. Conjuntos dinámicos | `cap05/inserte_en_orden.c` | E5.4: inserteenorden |
 | 5. Conjuntos dinámicos | `cap05/inserte_en_orden_header.c` | E5.4: inserteenordenHeader |
+| 6. Árboles binarios de búsqueda | `cap06/buscar_maximo_iterativo.c` | BuscarMaximoIterativo y BuscaMaximo |
+| 6. Árboles binarios de búsqueda | `cap06/menor_descendiente_iterativo.c` | MenorDescendienteIterativoSD |
+| 6. Árboles binarios de búsqueda | `cap06/sucesor.c` | Sucesor (usa puntero al padre) |
+| 6. Árboles binarios de búsqueda | `cap06/buscar_iterativo.c` | BuscarIterativo |
+| 6. Árboles binarios de búsqueda | `cap06/buscar_recursivo.c` | BuscarRecursivo |
+| 6. Árboles binarios de búsqueda | `cap06/buscar_recursivo2.c` | BuscarRecursivo2 |
+| 6. Árboles binarios de búsqueda | `cap06/insertar_iterativo.c` | InsertarIterativo |
+| 6. Árboles binarios de búsqueda | `cap06/insert2.c` | Insert2 (ver nota del editor) |
+| 6. Árboles binarios de búsqueda | `cap06/descartar.c` | Descartar recursivo (ver nota del editor) |
+| 6. Árboles binarios de búsqueda | `cap06/descarte_iterativo.c` | DescarteIterativo |
+| 6. Árboles binarios de búsqueda | `cap06/descarte_raiz.c` | Descarte_Raiz |
+| 6. Árboles binarios de búsqueda | `cap06/numero_de_hojas.c` | NumerodeHojas |
+| 6. Árboles binarios de búsqueda | `cap06/split.c` | split |
+| 6. Árboles binarios de búsqueda | `cap06/insertar_raiz.c` | InsertarRaiz |
+| 6. Árboles binarios de búsqueda | `cap06/join.c` | join |
+| 6. Árboles binarios de búsqueda | `cap06/lrot.c` | lrot y rrot |
+| 6. Árboles binarios de búsqueda | `cap06/inserte_raiz.c` | InserteRaiz (ver nota del editor) |
+| 6. Árboles binarios de búsqueda | `cap06/print_nodo.c` | printNodo y Mostrar |
+| 6. Árboles binarios de búsqueda | `cap06/contar_menor_o_igual.c` | P6.1: ContarMenor_o_Igual |
+| 6. Árboles binarios de búsqueda | `cap06/imprime_trayectoria.c` | P6.3: imprimetrayectoria |
+| 6. Árboles binarios de búsqueda | `cap06/trayectoria2.c` | P6.3: trayectoria2 (ver nota del editor) |
+| 6. Árboles binarios de búsqueda | `cap06/imp_iterativo.c` | P6.3: ImpIterativo |
+| 6. Árboles binarios de búsqueda | `cap06/cola_macros.c` | P6.3: tipos y macros de la cola (ver nota del editor) |
 | 8. Colas de prioridad | `cap08/heap.c` | Heap con `siftdown` basada en while |
 | 8. Colas de prioridad | `cap08/heap_for.c` | Heap con `siftdown` basada en for |
