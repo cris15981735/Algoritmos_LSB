@@ -181,3 +181,11 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 19. Árboles izquierdistas | `cap19/balance.c` | Segmento de 19.3: balance del trayecto derecho (fragmento) |
 | 19. Árboles izquierdistas | `cap19/crea_nodo.c` | getnodo e initqueue |
 | 19. Árboles izquierdistas | `cap19/mezclar.c` | merge: mezcla de dos leftist (ver nota del editor) |
+| 20. Skew heaps | `cap20/td_crea_nodo.c` | Top-down: getnodo e initqueue |
+| 20. Skew heaps | `cap20/td_mezclar.c` | Top-down: meld, mezcla con intercambio |
+| 20. Skew heaps | `cap20/td_test.c` | Top-down: test de las funciones |
+| 20. Skew heaps | `cap20/bu_lazo_mezcla.c` | Bottom-up: lazo de mezcla de 20.12 (fragmento) |
+| 20. Skew heaps | `cap20/bu_tipos.c` | Bottom-up: tipos y getnodo |
+| 20. Skew heaps | `cap20/bu_insertar.c` | Bottom-up: insert |
+| 20. Skew heaps | `cap20/bu_descartar.c` | Bottom-up: dequeue (ver nota del editor) |
+| 20. Skew heaps | `cap20/bu_test.c` | Bottom-up: test (ver nota del editor) |
