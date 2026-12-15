@@ -8,6 +8,7 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 
 ## Contenido
 
+- [Libro en PDF](#libro-en-pdf)
 - [Cómo usar el código](#cómo-usar-el-código)
 - [Erratas](#erratas)
 - [Código por capítulo](#código-por-capítulo)
@@ -43,6 +44,10 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
   - [Apéndices](#apéndices)
     - [A2. Introducción al lenguaje C](#a2-introducción-al-lenguaje-c) (26)
     - [A3. Introducción a analizadores léxicos](#a3-introducción-a-analizadores-léxicos) (10)
+
+## Libro en PDF
+
+[Estructuras-de-Datos-y-Algoritmos-edicion-revisada.pdf](Estructuras-de-Datos-y-Algoritmos-edicion-revisada.pdf) (982 páginas, 8,9 MB). El texto del autor se mantiene intacto; el código se reformateó y se agregaron notas marcadas como «Nota del editor».
 
 ## Cómo usar el código
 
