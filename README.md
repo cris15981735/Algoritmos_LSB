@@ -85,3 +85,22 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 7. Tablas de hash | `cap07/e7_3_test.c` | E7.3: test de las funciones de 7.6.2.5 |
 | 8. Colas de prioridad | `cap08/heap.c` | Heap con `siftdown` basada en while |
 | 8. Colas de prioridad | `cap08/heap_for.c` | Heap con `siftdown` basada en for |
+| 9. Ordenar | `cap09/selectsort.c` | selectsort (selección) |
+| 9. Ordenar | `cap09/bubblesort.c` | bubbleSort |
+| 9. Ordenar | `cap09/binary_insertsort.c` | BinaryInsertSort (inserción binaria) |
+| 9. Ordenar | `cap09/shellsort_shell.c` | Shellsort original |
+| 9. Ordenar | `cap09/shellsort_knuth.c` | Shellsort, secuencia de Knuth |
+| 9. Ordenar | `cap09/shellsort_ciura.c` | Shellsort, secuencia de Ciura (ver nota del editor) |
+| 9. Ordenar | `cap09/siftdown.c` | siftdown (heapsort) |
+| 9. Ordenar | `cap09/qsort.c` | Quicksort recursivo (ver nota del editor) |
+| 9. Ordenar | `cap09/particion_cormen.c` | Partición de Cormen (ver nota del editor) |
+| 9. Ordenar | `cap09/qsort_sedgewick.c` | Partición y Quicksort de Sedgewick |
+| 9. Ordenar | `cap09/qsort_norec.c` | Quicksort no recursivo (ver nota del editor) |
+| 9. Ordenar | `cap09/datos.h` | datos.h: tipos para el stack |
+| 9. Ordenar | `cap09/stack.c` | stack.c: stack en arreglo dinámico (ver nota del editor) |
+| 9. Ordenar | `cap09/merge.c` | Mezcla de dos arreglos |
+| 9. Ordenar | `cap09/merge_in_situ.c` | Mezcla in situ (mergeI) |
+| 9. Ordenar | `cap09/merge_listas.c` | Mezcla de listas enlazadas |
+| 9. Ordenar | `cap09/countsort.c` | countSort |
+| 9. Ordenar | `cap09/p9_1_qsort.c` | P9.1: Quicksort con clave compuesta (ver nota del editor) |
+| 9. Ordenar | `cap09/p9_1_qsorta_qsortd.c` | P9.1: qsorta y qsortd |
