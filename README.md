@@ -30,5 +30,10 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 2. Estructuras de datos en C | `cap02/e11.c` | Ejercicio E11 |
 | 2. Estructuras de datos en C | `cap02/e12.c` | Ejercicio E12 |
 | 2. Estructuras de datos en C | `cap02/e13.c` | Ejercicio E13 |
+| 3. Administración de la memoria | `cap03/f_g_frames.c` | Ejemplo 3.3: función f que invoca a g (fragmento) |
+| 3. Administración de la memoria | `cap03/strcpy_versiones.c` | strcpy2, strcpy3 y strcpy4 (fragmento) |
+| 3. Administración de la memoria | `cap03/arreglo_dinamico.c` | Ejemplo 3.11: arreglo dinámico de enteros (fragmento) |
+| 3. Administración de la memoria | `cap03/crea_matriz.c` | Ejemplo 3.13: CreaMatriz y BorreMatriz (fragmento) |
+| 3. Administración de la memoria | `cap03/crea_nodo.c` | Ejemplo 3.14: CreaNodo y LiberaNodo (fragmento) |
 | 8. Colas de prioridad | `cap08/heap.c` | Heap con `siftdown` basada en while |
 | 8. Colas de prioridad | `cap08/heap_for.c` | Heap con `siftdown` basada en for |
