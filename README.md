@@ -35,5 +35,7 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 3. Administración de la memoria | `cap03/arreglo_dinamico.c` | Ejemplo 3.11: arreglo dinámico de enteros (fragmento) |
 | 3. Administración de la memoria | `cap03/crea_matriz.c` | Ejemplo 3.13: CreaMatriz y BorreMatriz (fragmento) |
 | 3. Administración de la memoria | `cap03/crea_nodo.c` | Ejemplo 3.14: CreaNodo y LiberaNodo (fragmento) |
+| 4. Complejidad temporal | `cap04/busqueda_binaria.c` | Búsqueda binaria (fragmento) |
+| 4. Complejidad temporal | `cap04/dividelog.c` | División en tiempo logarítmico (fragmento) |
 | 8. Colas de prioridad | `cap08/heap.c` | Heap con `siftdown` basada en while |
 | 8. Colas de prioridad | `cap08/heap_for.c` | Heap con `siftdown` basada en for |
