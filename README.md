@@ -145,3 +145,14 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 14. Árboles enhebrados | `cap14/insertar.c` | Insertar en árbol enhebrado por la derecha |
 | 14. Árboles enhebrados | `cap14/descartar.c` | Descartar con nodo centinela |
 | 14. Árboles enhebrados | `cap14/test.c` | testrtbst: verifica las propiedades del árbol enhebrado |
+| 15. Árboles AA | `cap15/ascenso_izquierda.c` | Segmento: rebalance al ascender por la izquierda en el descarte |
+| 15. Árboles AA | `cap15/buscar_centinela.c` | Buscar con nodo centinela |
+| 15. Árboles AA | `cap15/tipos.c` | Tipos de datos, centinela e iniciación |
+| 15. Árboles AA | `cap15/crea_nodo.c` | getnodo: nodo nuevo en nivel 1 |
+| 15. Árboles AA | `cap15/operaciones.c` | rrot, lrot, skew y split |
+| 15. Árboles AA | `cap15/buscar2.c` | Buscar2: búsqueda clásica con dos comparaciones |
+| 15. Árboles AA | `cap15/buscar1.c` | Buscar1: búsqueda con una comparación |
+| 15. Árboles AA | `cap15/insertar.c` | insertar en árbol AA |
+| 15. Árboles AA | `cap15/descartar.c` | descartar en árbol AA (ver nota del editor) |
+| 15. Árboles AA | `cap15/check.c` | check: verificación de las propiedades |
+| 15. Árboles AA | `cap15/test.c` | Test de las funciones |
