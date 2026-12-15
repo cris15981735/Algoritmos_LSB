@@ -218,3 +218,10 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 24. Transformada rápida de Fourier | `cap24/contadorinverso.c` | Reordenamiento generando la imagen especular del índice |
 | 24. Transformada rápida de Fourier | `cap24/mariposa_pares.c` | Genera los pares de la operación mariposa por nivel |
 | 24. Transformada rápida de Fourier | `cap24/fft.c` | FFT directa e inversa con partes real e imaginaria |
+| 25. Listas aleatorizadas. Skip lists. | `cap25/skiplist_nodo.c` | Constantes, macro newNodeOfLevel y nodo de la lista de saltos |
+| 25. Listas aleatorizadas. Skip lists. | `cap25/crear_liberar.c` | Crea y libera una lista de saltos |
+| 25. Listas aleatorizadas. Skip lists. | `cap25/listar.c` | Muestra el número de nodos por nivel y punteros por clave |
+| 25. Listas aleatorizadas. Skip lists. | `cap25/nivel_aleatorio.c` | Genera el nivel aleatorio de un nodo nuevo |
+| 25. Listas aleatorizadas. Skip lists. | `cap25/insertar_descartar.c` | Inserción y descarte en la lista de saltos |
+| 25. Listas aleatorizadas. Skip lists. | `cap25/buscar.c` | Búsqueda en la lista de saltos |
+| 25. Listas aleatorizadas. Skip lists. | `cap25/test_skiplist.c` | Prueba de las funciones de la lista de saltos |
