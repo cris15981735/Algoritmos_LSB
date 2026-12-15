@@ -104,3 +104,19 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 9. Ordenar | `cap09/countsort.c` | countSort |
 | 9. Ordenar | `cap09/p9_1_qsort.c` | P9.1: Quicksort con clave compuesta (ver nota del editor) |
 | 9. Ordenar | `cap09/p9_1_qsorta_qsortd.c` | P9.1: qsorta y qsortd |
+| 10. Grafos | `cap10/grafo_showm.c` | GRAPHshowM: matriz de adyacencias |
+| 10. Grafos | `cap10/grafo_path.c` | pathR y GRAPHpath: existe trayectoria entre dos vértices |
+| 10. Grafos | `cap10/dfs_indente.c` | Búsqueda en profundidad que muestra los llamados con indentación |
+| 10. Grafos | `cap10/dfs_no_recursivo.c` | Búsqueda en profundidad no recursiva, con stack |
+| 10. Grafos | `cap10/bfs.c` | bfs: búsqueda primero en extensión |
+| 10. Grafos | `cap10/grafo_search_bfs.c` | GRAPHsearchBFS |
+| 10. Grafos | `cap10/grafo_ponderado.c` | Funciones del grafo con pesos |
+| 10. Grafos | `cap10/dfs_ponderado.c` | Búsqueda en profundidad en grafo con pesos |
+| 10. Grafos | `cap10/prim.c` | mstPrim: algoritmo de Prim |
+| 10. Grafos | `cap10/kruskal.c` | mstKruskal: algoritmo de Kruskal con foresta |
+| 10. Grafos | `cap10/qsortnw.c` | qsortnw: Quicksort de elementos por peso |
+| 10. Grafos | `cap10/union_find.c` | Union-find: find, UFfind, UFunion |
+| 10. Grafos | `cap10/union_find_variantes.c` | Variantes de union-find (UFfind1, UFunion1) |
+| 10. Grafos | `cap10/grafo_orientado.c` | Funciones del grafo orientado con pesos |
+| 10. Grafos | `cap10/dfs_trayectorias.c` | Árbol de trayectorias con búsqueda en profundidad |
+| 10. Grafos | `cap10/dijkstra.c` | sptDijkstra: algoritmo de Dijkstra |
