@@ -125,3 +125,13 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 11. Árboles AVL | `cap11/rotacion_izquierda.c` | lrot: rotación simple a la izquierda |
 | 11. Árboles AVL | `cap11/rotacion_derecha.c` | rrot: rotación simple a la derecha (ver nota del editor) |
 | 11. Árboles AVL | `cap11/otras_funciones.c` | Error, Altura, deltree, inorder |
+| 12. Árboles coloreados | `cap12/crea_nodo.c` | CreaNodo (nodo rojo) |
+| 12. Árboles coloreados | `cap12/sucesor.c` | sucesor con puntero al padre |
+| 12. Árboles coloreados | `cap12/predecesor.c` | predecesor |
+| 12. Árboles coloreados | `cap12/rotacion_izquierda.c` | lrot con puntero al padre |
+| 12. Árboles coloreados | `cap12/rotacion_derecha.c` | rrot con puntero al padre |
+| 12. Árboles coloreados | `cap12/altura_negra.c` | bh: altura negra |
+| 12. Árboles coloreados | `cap12/revisa_propiedades.c` | RevisaPropiedades del árbol coloreado |
+| 12. Árboles coloreados | `cap12/insertar.c` | insertar en árbol coloreado |
+| 12. Árboles coloreados | `cap12/descartar.c` | descarta y delete_fix (ver nota del editor) |
+| 12. Árboles coloreados | `cap12/test.c` | Test de las operaciones (ver nota del editor) |
