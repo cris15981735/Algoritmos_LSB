@@ -204,3 +204,13 @@ Código C del libro *Estructuras de Datos y Algoritmos* del profesor Leopoldo Si
 | 22. Pairing heaps | `cap22/insertar.c` | enqueue |
 | 22. Pairing heaps | `cap22/descartar.c` | dequeue: pares y selección de la nueva raíz (ver nota del editor) |
 | 22. Pairing heaps | `cap22/test.c` | Test de las funciones |
+| 23. Algoritmos numéricos | `cap23/ludcmp.c` | Descomposición LU de Doolittle |
+| 23. Algoritmos numéricos | `cap23/lufwbksb.c` | Substituciones hacia adelante y hacia atrás |
+| 23. Algoritmos numéricos | `cap23/sor.c` | Método SOR (ver nota del editor: no compila tal cual) |
+| 23. Algoritmos numéricos | `cap23/euler.c` | Método de Euler para ecuaciones de estado |
+| 23. Algoritmos numéricos | `cap23/genseq.c` | Genera puntos para pointplot de Maple |
+| 23. Algoritmos numéricos | `cap23/ejemplo_euler.c` | Ejemplo de uso de euler y genseq |
+| 23. Algoritmos numéricos | `cap23/simpson.c` | Integral por la regla de Simpson (ver nota del editor) |
+| 23. Algoritmos numéricos | `cap23/newton_raphson.c` | Raíz por Newton-Raphson en un intervalo |
+| 23. Algoritmos numéricos | `cap23/rk4_phi.mpl` | Maple: genera la función Φ de Runge-Kutta de cuarto orden |
+| 23. Algoritmos numéricos | `cap23/rk4_taylor.mpl` | Maple: primer término del error (serie de Taylor) |
